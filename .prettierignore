@@ -1,0 +1,11 @@
+.next
+node_modules
+dist
+build
+coverage
+package-lock.json.cursor
+.playwright-cli
+.taste-skill
+shots
+AGENTS.md
+CLAUDE.md

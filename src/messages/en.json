@@ -1,0 +1,229 @@
+{
+  "metadata": {
+    "title": "Frontend Developer | React, Next.js and React Native",
+    "titleTemplate": "%s | {name}",
+    "description": "Portfolio of Rodrigo Guedes dos Santos, a front-end developer with 5+ years of experience in React, Next.js, TypeScript and React Native, for web and mobile.",
+    "projectsDescription": "Case study: {title}."
+  },
+  "common": {
+    "placeholder": "Placeholder",
+    "externalLink": "opens in a new tab",
+    "skipToContent": "Skip to content",
+    "year": "Year",
+    "present": "Present",
+    "to": "to"
+  },
+  "nav": {
+    "label": "Main navigation",
+    "about": "About",
+    "stack": "Stack",
+    "projects": "Projects",
+    "experience": "Experience",
+    "education": "Education",
+    "contact": "Contact",
+    "open": "Open menu",
+    "close": "Close menu",
+    "home": "Go to the top of the home page"
+  },
+  "language": {
+    "label": "Language",
+    "switchTo": "Switch language to {language}"
+  },
+  "header": {
+    "contactCta": "Contact"
+  },
+  "hero": {
+    "eyebrow": "Frontend Developer",
+    "title": ["Building", "digital", "experiences."],
+    "accentLine": 2,
+    "lead": "Front-end developer with 5+ years building modern interfaces in React, Next.js, TypeScript and React Native: fast, accessible and easy to maintain.",
+    "specialties": "Specialties",
+    "ctaProjects": "View projects",
+    "ctaContact": "Get in touch",
+    "availability": {
+      "available": "Available for new projects",
+      "limited": "Limited availability",
+      "unavailable": "Not available right now"
+    },
+    "orbLabel": "Decorative interactive 3D sphere",
+    "scroll": "Scroll"
+  },
+  "about": {
+    "eyebrow": "01 — About",
+    "title": "Fast, accessible, easy-to-maintain interfaces.",
+    "summary": [
+      "I am a Front-end Developer with 5+ years building modern interfaces in React, Next.js, TypeScript and React Native. I focus on shipping fast, accessible and maintainable products, with a Design System, automated tests and attention to performance.",
+      "I have worked on AI-powered educational products (OpenAI, Anthropic and LangChain integrations), high-scale web platforms and Expo mobile apps with biometrics, push notifications and store releases. I work well with Figma, Design Systems (Tailwind, Radix, Storybook) and Agile/Scrum teams.",
+      "I am looking for Front-end or Mobile Developer roles on teams that value code quality, testing and good engineering."
+    ],
+    "photoAlt": "Portrait placeholder",
+    "photoPlaceholder": "Add your photo in src/data/profile.ts",
+    "details": {
+      "location": "Location",
+      "availability": "Availability",
+      "focus": "Focus",
+      "focusValue": "Front end, web and mobile"
+    },
+    "specialtiesTitle": "Specialties",
+    "specialties": [
+      "Web interfaces with React, Next.js and TypeScript",
+      "Mobile apps with React Native and Expo",
+      "Design System with Tailwind, Radix UI and Storybook",
+      "Automated testing with Jest, Vitest and Testing Library"
+    ],
+    "trajectoryTitle": "Trajectory",
+    "trajectory": "I started in the technical Informatics course at ETEC (2017) and, in 2020, joined namBBU as an intern, building landing pages, dashboards and apps with React and React Native. Since then I have worked on financial systems, an AI educational platform and micro front ends, always focused on quality, testing and Design Systems.",
+    "resultsTitle": "Results",
+    "results": [
+      "Test coverage from ~40% to 75%+ and ~30% fewer production bugs",
+      "~20% shorter load time on critical screens",
+      "Deploys from ~2h down to ~15 min with CI/CD (GitHub Actions, Docker, AWS)",
+      "~35% more organic traffic on landing pages through SEO and load optimization"
+    ],
+    "domainsTitle": "Where I have worked",
+    "domains": [
+      "AI educational products (OpenAI, Anthropic, LangChain)",
+      "High-scale web platforms and financial systems",
+      "Expo mobile apps: biometrics, push and store releases",
+      "Agile/Scrum teams, with Figma and CI/CD"
+    ]
+  },
+  "stack": {
+    "eyebrow": "02 — Tech stack",
+    "title": "The tools I build with.",
+    "intro": "Grouped by purpose. Primary technologies are the ones I work with most; the rest complement them.",
+    "core": "Primary",
+    "complementary": "Complementary",
+    "categories": {
+      "frontend": "Frontend",
+      "styling": "Styling",
+      "tools": "Tools"
+    }
+  },
+  "projects": {
+    "eyebrow": "03 — Featured projects",
+    "title": "Selected work",
+    "intro": "Personal projects in web and mobile, published on my GitHub. Open any of them for the details.",
+    "filterLabel": "Filter projects by category",
+    "all": "All",
+    "categories": {
+      "web": "Web Applications",
+      "mobile": "Mobile Applications",
+      "landing": "Landing Pages",
+      "experiment": "UI Experiments"
+    },
+    "caseStudy": "Read case study",
+    "demo": "Live demo",
+    "repo": "GitHub",
+    "empty": "No projects in this category yet.",
+    "count": "{count, plural, one {# project} other {# projects}}",
+    "problemLabel": "Problem",
+    "technologiesLabel": "Technologies"
+  },
+  "project": {
+    "back": "All projects",
+    "breadcrumb": "Project navigation",
+    "meta": {
+      "category": "Category",
+      "role": "Role",
+      "year": "Year",
+      "stack": "Stack",
+      "links": "Links"
+    },
+    "sections": {
+      "overview": "Overview",
+      "context": "Context",
+      "challenge": "Challenge",
+      "solution": "Solution",
+      "decisions": "Technical decisions",
+      "features": "Features",
+      "technologies": "Technologies",
+      "gallery": "Gallery",
+      "links": "Links"
+    },
+    "demo": "Live demo",
+    "repo": "Source code on GitHub",
+    "mockupAlt": "{title}: interface illustration",
+    "mockupNote": "Generated illustration, not a real screenshot.",
+    "next": "Next project",
+    "prev": "Previous project",
+    "placeholderNote": "This case study uses placeholder content. Replace it in src/data/projects.ts."
+  },
+  "experience": {
+    "eyebrow": "04 — Experience",
+    "title": "Where I have worked.",
+    "intro": "Roles, responsibilities and the technologies used in each.",
+    "responsibilities": "Responsibilities",
+    "technologies": "Technologies",
+    "current": "Current"
+  },
+  "education": {
+    "eyebrow": "05 — Education",
+    "title": "Education and learning.",
+    "kinds": {
+      "degree": "Degree",
+      "course": "Course",
+      "certification": "Certification",
+      "specialization": "Specialization"
+    }
+  },
+  "contact": {
+    "eyebrow": "06 — Contact",
+    "title": ["Have a project in mind?", "Let's build", "something great."],
+    "accentLine": 2,
+    "intro": "Tell me about the project, the team and the timeline. I read every message.",
+    "channels": "Direct channels",
+    "email": "Email",
+    "linkedin": "LinkedIn",
+    "github": "GitHub",
+    "form": {
+      "title": "Send a message",
+      "name": "Name",
+      "namePlaceholder": "Your full name",
+      "email": "Email",
+      "emailPlaceholder": "you@company.com",
+      "subject": "Subject",
+      "subjectPlaceholder": "What is this about?",
+      "message": "Message",
+      "messagePlaceholder": "Tell me about your project…",
+      "submit": "Send message",
+      "sending": "Sending…",
+      "required": "required",
+      "errorSummary": "Please fix the highlighted fields.",
+      "errors": {
+        "required": "This field is required.",
+        "email": "Enter a valid email address.",
+        "tooShort": "Write at least {min} characters.",
+        "tooLong": "Keep it under {max} characters."
+      },
+      "success": {
+        "title": "Message sent",
+        "body": "Thanks for reaching out. I will reply as soon as possible.",
+        "again": "Send another message"
+      },
+      "failure": {
+        "title": "The message could not be sent",
+        "generic": "Something went wrong while sending. Please try again or write to me directly.",
+        "unconfigured": "Sending from this form is not configured yet. Please write to me directly at the email below.",
+        "retry": "Try again",
+        "writeDirectly": "Write directly to {email}"
+      }
+    }
+  },
+  "footer": {
+    "tagline": "Frontend developer building digital experiences for web and mobile.",
+    "navigation": "Footer navigation",
+    "social": "Social links",
+    "rights": "All rights reserved.",
+    "backToTop": "Back to top",
+    "builtWith": "Built with Next.js, TypeScript and Motion."
+  },
+  "notFound": {
+    "title": "Page not found",
+    "body": "The page you are looking for does not exist or has moved.",
+    "home": "Back to home"
+  },
+  "cursor": {
+    "view": "View"
+  }
+}
