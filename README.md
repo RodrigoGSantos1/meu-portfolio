@@ -41,6 +41,12 @@ Defina também `NEXT_PUBLIC_SITE_URL` com o domínio real (canonical, hreflang, 
 
 O jeito mais simples de ativar o formulário sem domínio próprio é o [Formspree](https://formspree.io): crie um formulário e use a URL dele em `CONTACT_WEBHOOK_URL`.
 
+## Publicado em
+
+https://meu-portfolio-ruby-zeta.vercel.app/pt
+
+O endereço usado em canonical, sitemap e Open Graph está em `PRODUCTION_URL` (`src/data/profile.ts`). Ao ligar um domínio próprio, defina `NEXT_PUBLIC_SITE_URL`.
+
 ## Publicando na Vercel
 
 1. Envie o projeto para um repositório no GitHub.

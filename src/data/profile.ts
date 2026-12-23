@@ -35,14 +35,22 @@ export const profile: Profile = {
   placeholder: false,
 };
 
+/** Published address of the portfolio. */
+export const PRODUCTION_URL = "https://meu-portfolio-ruby-zeta.vercel.app";
+
 /**
- * Production origin. Set NEXT_PUBLIC_SITE_URL in the deployment environment;
- * on Vercel the project's production domain is used when it is not set.
+ * Site origin. NEXT_PUBLIC_SITE_URL wins (use it for a custom domain); then the
+ * Vercel production domain; production builds fall back to PRODUCTION_URL and
+ * local development to http://localhost:3000.
  */
 export function siteUrl(): string {
   const vercel = process.env.VERCEL_PROJECT_PRODUCTION_URL;
+  const fallback =
+    process.env.NODE_ENV === "production"
+      ? PRODUCTION_URL
+      : "http://localhost:3000";
   const origin =
     process.env.NEXT_PUBLIC_SITE_URL ??
-    (vercel ? `https://${vercel}` : "http://localhost:3000");
+    (vercel ? `https://${vercel}` : fallback);
   return origin.replace(/\/$/, "");
 }
